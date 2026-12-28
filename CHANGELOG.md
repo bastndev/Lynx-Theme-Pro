@@ -21,6 +21,12 @@ Following VS Code best practices, Lynx Theme Pro uses semantic versioning for al
 <br>
 <!-- --- -->
 
+## [6.0.0] - 12/28/2026
+ - [NEW] Theme called `09_Lynx-Rust-theme.json` and siport torust
+ - [BETTER] 8 themes 
+ 
+---
+
 ## [5.4.0] - 11/18/2026
 
 ### Rust support 🦀
