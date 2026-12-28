@@ -2,7 +2,7 @@
   "name": "lynx-theme",
   "displayName": "%extension.displayName%",
   "description": "%extension.description%",
-  "version": "5.4.0",
+  "version": "6.0.0",
   "publisher": "bastndev",
   "license": "MIT",
   "engines": {
@@ -99,6 +99,11 @@
         "label": "8. LIQUIDㅤㅤ(Lynx Theme) 🧪",
         "uiTheme": "vs-dark",
         "path": "./src/themes/08_Lynx-Liquid-theme.json"
+      },
+      {
+        "label": "9. RUSTㅤㅤ(Lynx Theme)",
+        "uiTheme": "vs-dark",
+        "path": "./src/themes/09_Lynx-Rust-theme.json"
       }
     ],
     "iconThemes": [

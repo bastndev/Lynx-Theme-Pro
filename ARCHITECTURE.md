@@ -1,6 +1,6 @@
 # 🏗️ Lynx Theme Pro — Architecture
 
-A VS Code extension that ships **8 themes**, a **1280+ SVG icon pack**, and an experimental **Glassmorphism blur engine**.
+A VS Code extension that ships **9 themes**, a **1280+ SVG icon pack**, and an experimental **Glassmorphism blur engine**.
 
 ---
 
@@ -10,7 +10,7 @@ A VS Code extension that ships **8 themes**, a **1280+ SVG icon pack**, and an e
 Lynx-Theme-Pro/
 ├── .vscode/                             # Editor workspace settings
 ├── src/
-│   ├── themes/                          # 8 theme JSONs + Liquid (blur) engine
+│   ├── themes/                          # 9 theme JSONs + Liquid (blur) engine
 │   │   ├── 01_Lynx-Dark-theme.json
 │   │   ├── 02_Lynx-Light-theme.json
 │   │   ├── 03_Lynx-Night-theme.json
@@ -19,6 +19,7 @@ Lynx-Theme-Pro/
 │   │   ├── 06_Lynx-Kiro-theme.json
 │   │   ├── 07_Lynx-NVIM-theme.json
 │   │   ├── 08_Lynx-Liquid-theme.json
+│   │   ├── 09_Lynx-Rust-theme.json
 │   │   └── liquid-theme/                # 🧪 Glassmorphism engine (TS)
 │   │       ├── css/                     # Per-OS CSS patches
 │   │       ├── platforms/               # OS detection & integration
@@ -69,20 +70,21 @@ Lynx-Theme-Pro/
 
 ---
 
-## 🎨 The 8 Themes
+## 🎨 The 9 Themes
 
 | # | Theme | Type |
 | :- | :---- | :--- |
 | 1 | **DARK** | Dark |
 | 2 | **LIGHT** | Light |
 | 3 | **NIGHT** | Dark |
-| 4 | **GHIBLI** | Dark |
+| 4 | **GHIBLI** | Light |
 | 5 | **FURY** | Dark |
 | 6 | **KIRO** | Dark |
 | 7 | **NVIM** | Dark |
-| 8 | **BLUR** 🧪 | Dark + Glass |
+| 8 | **LIQUID** 🧪 | Dark + Glass |
+| 9 | **RUST** | Dark |
 
-The `01_` prefix isn't decoration — VS Code sorts the theme picker alphabetically, so the numeric prefixes guarantee display order.
+Keep the numeric prefixes in filenames and picker labels in sync. All nine JSONC files share the same keys, scopes, styles, comments and line numbers. Only theme metadata and colors vary. Add new rules at the same position in every file. The Rust-specific TextMate rules are at the end of `tokenColors`.
 
 ---
 
@@ -116,7 +118,7 @@ blur-theme.js
 
 ## 📦 What VS Code Loads
 
-`package.json` is the single source of truth. It declares the 8 themes and 4 icon themes via `contributes`. The `.vscodeignore` file strips `public/` and dev configs from the published VSIX bundle.
+`package.json` declares the 9 color themes, 3 file icon themes and 2 product icon themes via `contributes`. The `.vscodeignore` file strips `public/`, `Future/` and dev configs from the published VSIX bundle.
 
 ---
 
