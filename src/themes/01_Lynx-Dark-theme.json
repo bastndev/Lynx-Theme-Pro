@@ -1650,6 +1650,100 @@
         "foreground": "#00E8C8",
         "fontStyle": "bold"
       }
+    },
+
+    // ===== RUST SPECIFIC =====
+    {
+      "name": "Rust Macros",
+      "scope": [
+        "entity.name.function.macro.rust",
+        "entity.name.function.macro.rules.rust",
+        "entity.name.type.macro.rust"
+      ],
+      "settings": {
+        "foreground": "#C870FF",
+        "fontStyle": "bold italic"
+      }
+    },
+    {
+      "name": "Rust Attributes",
+      "scope": [
+        "meta.attribute.rust",
+        "punctuation.definition.attribute.rust",
+        "punctuation.brackets.attribute.rust"
+      ],
+      "settings": {
+        "foreground": "#8979F8",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Rust Lifetimes",
+      "scope": ["punctuation.definition.lifetime.rust", "entity.name.type.lifetime.rust"],
+      "settings": {
+        "foreground": "#C870FF",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Rust Traits",
+      "scope": ["entity.name.type.trait.rust"],
+      "settings": {
+        "foreground": "#4DB8FF",
+        "fontStyle": "bold italic"
+      }
+    },
+    {
+      "name": "Rust Primitive Types",
+      "scope": ["storage.type.primitive.rust", "storage.type.numeric.rust"],
+      "settings": {
+        "foreground": "#4DB8FF",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Rust Option and Result Variants",
+      "scope": ["entity.name.type.option.rust", "entity.name.type.result.rust"],
+      "settings": {
+        "foreground": "#00E8C8",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Rust Modules and Paths",
+      "scope": ["entity.name.module.rust", "entity.name.namespace.rust"],
+      "settings": {
+        "foreground": "#F5903A",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Rust Borrowing and Mutability",
+      "scope": [
+        "keyword.operator.borrow.rust",
+        "keyword.operator.borrow.and.rust",
+        "keyword.operator.dereference.rust",
+        "storage.modifier.mut.rust"
+      ],
+      "settings": {
+        "foreground": "#FF5FA8",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Rust Error Propagation",
+      "scope": ["keyword.operator.question.rust"],
+      "settings": {
+        "foreground": "#FF54A4",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Rust Format Placeholders",
+      "scope": ["meta.interpolation.rust", "punctuation.definition.interpolation.rust"],
+      "settings": {
+        "foreground": "#C870FF"
+      }
     }
   ]
 }

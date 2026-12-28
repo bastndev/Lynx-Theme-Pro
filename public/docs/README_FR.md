@@ -84,6 +84,10 @@
 #### 8. BLUR
 
   <img src="https://raw.githubusercontent.com/bastndev/Lynx-Theme-Pro/refs/heads/main/public/github/screenshots/themes/blur-theme.webp" alt="BLUR Theme Screenshot" width="100%">
+
+#### 9. RUST
+
+  <img src="https://raw.githubusercontent.com/bastndev/Lynx-Theme-Pro/refs/heads/main/public/github/screenshots/themes/rust-theme.png" alt="RUST Theme Screenshot" width="100%">
   </details>
 </details>
 

@@ -33,6 +33,7 @@ src/**
 # README.md, CHANGELOG.md, LICENSE and package.nls*.json stay (rendered by
 # the Marketplace).
 public/**
+Future/**
 AGENTS.md
 ARCHITECTURE.md
 CODE_OF_CONDUCT.md
