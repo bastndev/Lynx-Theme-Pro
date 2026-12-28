@@ -7,11 +7,14 @@
 
   "colors": {
     // TODO: MENU STATUS BAR MARK: - [TOP]
-    "titleBar.activeBackground":             "#111c21",    // - Title bar bg 
-    "titleBar.activeForeground":             "#ddeef0",    // - Title bar text 
+    "titleBar.activeBackground":             "#111c21",    // - Title bar bg
+    "titleBar.activeForeground":             "#ddeef0",    // - Title bar text
     "titleBar.inactiveBackground":           "#0c1519",    // - Title bar bg inactive
-    "titleBar.inactiveForeground":           "#4e7585",    // - Title bar text inactive
+    "titleBar.inactiveForeground":           "#6E8E9B",    // - Title bar text inactive
+    "window.activeBorder":                   "#00000000",  // - Active window border
+    "window.inactiveBorder":                 "#00000000",  // - Inactive window border
     "commandCenter.background":              "#0c1519",    // - Command Center bg
+    "commandCenter.foreground":              "#ddeef0",    // - Command Center text
     "commandCenter.border":                  "#1e3340",    // - Command Center border
     "commandCenter.activeBackground":        "#152028",    // - Command Center active bg
 
@@ -23,33 +26,36 @@
     "menu.selectionForeground":              "#3dd8ce",    // - Active click color
     "menu.separatorBackground":              "#1e3340",    // - Separator line
     "menubar.selectionBackground":           "#2db8b028",  // - Menubar selection bg
-    "menubar.selectionForeground":           "#3dd8ce",    // - Hover TOP text 1
+    "menubar.selectionForeground":           "#3dd8ce",    // - Menubar hover text
     "menu.selectionBorder":                  "#2db8b0",    // - Selected item border
     "menubar.selectionBorder":               "#2db8b0",    // - Menubar selection border
 
     "list.hoverBackground":                  "#1a2c35",    // - Hover bg
     "list.hoverForeground":                  "#ddeef0",    // - Text select
     "list.dropBackground":                   "#0c1519",    // - Drop bg
-    
+
     // TODO: ACTIVITY BAR MARK: [ONE-1]
     "banner.background":                     "#152028",    // - Banner bg
     "banner.foreground":                     "#ddeef0",    // - Banner text
     "banner.iconForeground":                 "#2db8b0",    // - Banner icon
     "activityBar.background":                "#111c21",    // - Activity bar bg
     "activityBar.foreground":                "#c0d8dc",    // - Activity bar text
+    "activityBar.inactiveForeground":        "#7D9CA5",    // - Inactive activity icon
     "activityBar.border":                    "#111c21",    // - Activity bar border
-    "activityBarTop.inactiveForeground":     "#3d5560",    // - No selection icon
-    "activityBarBadge.background":           "#2db8b0",    // - Badge bg
-    "activityBarBadge.foreground":           "#091418",    // - Badge text
+    "activityBarTop.inactiveForeground":     "#7D9CA5",    // - No selection icon
+    "activityBarBadge.background":           "#087872",    // - Badge bg
+    "activityBarBadge.foreground":           "#FFFFFF",    // - Badge text
+    "badge.background":                      "#087872",    // - Count badge bg
+    "badge.foreground":                      "#FFFFFF",    // - Count badge text
     "activityBar.activeBorder":              "#2db8b0",    // - Active item border
-    "activityBar.activeBackground":          "#2db8b030",  // - Active item 
+    "activityBar.activeBackground":          "#2db8b030",  // - Active item
     "activityBar.activeFocusBorder":         "#2db8b0",    // - Active item focus border
     "activityBarTop.foreground":             "#2db8b0",    // - Select icon
     "list.warningForeground":                "#e8a84a",    // - Warning text color
     "list.errorForeground":                  "#f07075",    // - Error text color
     "list.invalidItemForeground":            "#f07075",    // - Invalid item color
     "tree.indentGuidesStroke":               "#2db8b040",  // - Line guide Folder
-    
+
     // --- -- - Menu hover - click & select = RIGHT
     "list.activeSelectionBackground":        "#2db8b038",  // - Active bg
     "list.activeSelectionForeground":        "#ddeef0",    // - Active text color
@@ -58,22 +64,23 @@
     "list.focusBackground":                  "#1e3a44",    // - Focus bg
     "list.focusForeground":                  "#ddeef0",    // - Focus text
     "list.focusOutline":                     "#2db8b0",    // - Focus outline
-    "contrastActiveBorder":                  "#00000000",  // - contrast active border BOX-----
+    "contrastActiveBorder":                  "#00000000",  // - Active control outline
 
     // --- -- - Side Bar
-    "sideBar.background":                    "#111c21",    // - Ai and Side bar bg
-    "sideBar.foreground":                    "#8aaab0",    // - Text vscode all
-    "sideBarSectionHeader.background":       "#0c1519",    // - right bot bg
-    "sideBarTitle.foreground":               "#c0d8dc",    // - Explorer
-    "sideBarSectionHeader.foreground":       "#2db8b0",    // - Css text and BOT txt
+    "sideBar.background":                    "#111c21",    // - Side bar bg
+    "sideBar.foreground":                    "#97B3B9",    // - Text vscode all
+    "sideBarSectionHeader.background":       "#0c1519",    // - Section header bg
+    "sideBarTitle.foreground":               "#C0D8DC",    // - Explorer
+    "sideBarSectionHeader.foreground":       "#2db8b0",    // - Section header text
 
     // --- -- - Buttons
-    "button.background":                     "#1d9e98",    // - Button bg
-    "button.foreground":                     "#ffffff",    // - Button text
-    "button.hoverBackground":                "#2db8b0",    // - Button hover
-    "button.secondaryBackground":            "#152028",    // - Secondary button bg | FM-AM
-    "button.secondaryForeground":            "#2db8b0",    // - Secondary button text
-    "button.secondaryHoverBackground":       "#1e3340",    // - Secondary button hover
+    "button.background":                     "#087872",    // - Button bg
+    "button.foreground":                     "#FFFFFF",    // - Button text
+    "button.hoverBackground":                "#075F5C",    // - Button hover
+    "button.border":                         "#00000000",  // - Button border
+    "button.secondaryBackground":            "#153437",    // - Secondary button bg
+    "button.secondaryForeground":            "#ddeef0",    // - Secondary button text
+    "button.secondaryHoverBackground":       "#20464B",    // - Secondary button hover
     "toolbar.hoverBackground":               "#ffffff18",  // - button hover bg
 
     // --- -- - Editor hover widget
@@ -86,91 +93,109 @@
     "gitDecoration.modifiedResourceForeground":      "#2db8b0",    // - Modified files
     "gitDecoration.conflictingResourceForeground":   "#6aaedd",    // - Merge conflicts
     "gitDecoration.deletedResourceForeground":       "#f07075",    // - Deleted files
-    "gitDecoration.ignoredResourceForeground":       "#3d5560b8",  // - Ignored files
+    "gitDecoration.ignoredResourceForeground":       "#7D9CA5",    // - Ignored files
     "gitDecoration.untrackedResourceForeground":     "#3de070",    // - Untracked files
     "gitDecoration.stageModifiedResourceForeground": "#d4a83a",    // - Staged modified files
     "gitDecoration.stageDeletedResourceForeground":  "#d4a83a",    // - Staged deleted files
     "gitDecoration.submoduleResourceForeground":     "#d4a83a",    // - Submodules
     "gitDecoration.renamedResourceForeground":       "#d4a83a",    // - Renamed files
     "gitDecoration.addedResourceForeground":         "#d4a83a",    // - Added files
-    "editorGhostText.foreground":                    "#2a4050",    // - git commit txt
+    "editorGhostText.foreground":                    "#7D9CA5",    // - git commit txt
     "editorGutter.deletedBackground":                "#b84850",    // - Delete code
-    "editorGutter.modifiedBackground":               "#2db8b0",    // - Modified code
+    "editorGutter.modifiedBackground":               "#64B3FF",    // - Modified code
+
+    // --- -- - Git Graph
+    "scmGraph.foreground1":                         "#FFB000",    // - Graph line 1
+    "scmGraph.foreground2":                         "#DC267F",    // - Graph line 2
+    "scmGraph.foreground3":                         "#AA5B09",    // - Graph line 3
+    "scmGraph.foreground4":                         "#40B0A6",    // - Graph line 4
+    "scmGraph.foreground5":                         "#B66DFF",    // - Graph line 5
+    "scmGraph.historyItemRefColor":                 "#2DB8B0",    // - Local branch
+    "scmGraph.historyItemRemoteRefColor":           "#B88BFE",    // - Remote branch
+    "scmGraph.historyItemBaseRefColor":             "#F59252",    // - Base branch
+    "scmGraph.historyItemHoverAdditionsForeground": "#77D998",    // - Added lines in Git graph hover
+    "scmGraph.historyItemHoverDeletionsForeground": "#FF8694",    // - Deleted lines in Git graph hover
 
     // TODO: CODE EDITOR MARK: [TWO-2]
     "editor.background":                     "#10191f",    // - Editor bg
-    "editor.foreground":                     "#ddeef0",    // - Editor [STORE] text
+    "editorGutter.background":               "#10191f",    // - Editor gutter bg
+    "editor.foreground":                     "#ddeef0",    // - Editor text
     "editor.lineHighlightBackground":        "#2db8b00a",  // - Line highlight bg (improved contrast)
     "editor.foldBackground":                 "#2db8b012",
     "editor.lineHighlightBorder":            "#1e3340",    // - Line highlight border (visible)
-    "editor.selectionBackground":            "#2db8b050",  // - Selection bg (theme consistent)
+    "editor.selectionBackground":            "#2DB8B050",  // - Selection bg (theme consistent)
+    "editor.inactiveSelectionBackground":    "#2DB8B036",  // - Inactive selection bg
     "editor.rangeHighlightBackground":       "#6aaedd18",  // - Range highlight bg
+    "editor.hoverHighlightBackground":       "#2DB8B01A",  // - Hover highlight bg
     "editor.linkedEditingBackground":        "#2db8b028",
     "editor.wordHighlightBackground":        "#d4a83a22",  // - Word highlight bg
     "editor.wordHighlightStrongBackground":  "#2db8b028",  // - Word highlight strong bg
     "editor.selectionHighlightBackground":   "#d4a83a1e",  // - Selection highlight bg
+    "editor.selectionHighlightBorder":       "#2DB8B0AC",  // - Other occurrences border
 
-    "editorIndentGuide.background1":        "#1e334050",   // - Indent line
-    "editorIndentGuide.activeBackground1":  "#2db8b055",   // - Active indent line
+    "editorIndentGuide.background1":         "#1e334050",  // - Indent line
+    "editorIndentGuide.activeBackground1":   "#2db8b055",  // - Active indent line
 
     // --- -- - Tabs Header - TOP
     "editorGroupHeader.tabsBackground":      "#111c21",    // - Tabs header bg
     "editorGroupHeader.tabsBorder":          "#1e3340",    // - Tabs header border line horizontal
     "editorGroupHeader.border":              "#10191f",    // - Editor group header border=_
     "tab.border":                            "#1e3340",    // - Tab border Vertical
-    "tab.activeBackground":                  "#10191f",    // - bg select file 
+    "tab.activeBackground":                  "#10191f",    // - bg select file
     "tab.activeBorderTop":                   "#2db8b0",    // - Active tab border top
+    "tab.unfocusedActiveBorderTop":          "#00000000",  // - Unfocused active tab top border
     "tab.activeForeground":                  "#ddeef0",    // - Active tab text
     "tab.activeBorder":                      "#10191f",    // - Active tab border
     "tab.inactiveBackground":                "#111c21",    // - Inactive tab bg
-    "tab.inactiveForeground":                "#3d5560",    // - Inactive tab text
+    "tab.inactiveForeground":                "#7B8B93",    // - Inactive tab text
     "tab.hoverBackground":                   "#1a2c35",    // - hover
     "tab.hoverForeground":                   "#b0ccd0",    // - Tab hover text
     "tab.hoverBorder":                       "#1e3340",    // - Tab hover border
     "tab.unfocusedActiveForeground":         "#6a9098",    // - Unfocused active tab text
-    "tab.unfocusedInactiveForeground":       "#2e4a52",    // - Unfocused inactive tab text
+    "tab.unfocusedInactiveForeground":       "#798B90",    // - Unfocused inactive tab text
 
     // --- -- - Breadcrumb second-Header
     "breadcrumb.background":                 "#111c21",    // - bg second line
-    "breadcrumb.foreground":                 "#5a7880",    // - Breadcrumb text
+    "breadcrumb.foreground":                 "#738C93",    // - Breadcrumb text
     "breadcrumbPicker.background":           "#111c21",    // - Breadcrumb picker bg
     "breadcrumb.focusForeground":            "#3dd8ce",    // - Breadcrumb focus text
     "breadcrumb.activeSelectionForeground":  "#3dd8ce",    // - Breadcrumb active selection text
-    "editorStickyScrollHover.background":    "#1a2c35",    // - Select hover before white now black
+    "editorStickyScrollHover.background":    "#1a2c35",    // - Sticky scroll hover
 
     // --- -- - Scrollbar - RIGHT & (MINIMAP)
     "scrollbarSlider.background":            "#1a5a5838",  // - Scroll bar small and large
     "scrollbarSlider.hoverBackground":       "#1a5a5858",  // - Hover bg
     "scrollbarSlider.activeBackground":      "#1a5a5878",  // - Active bg
-    "scrollbar.shadow":                      "#0c151980",  // - SHADOW SCROLL
+    "scrollbar.shadow":                      "#0c151980",  // - Scrollbar shadow
 
     // --- -- - Minimap
-    "minimap.background":                          "#111c21",    // - Minimap bg
-    "minimap.errorHighlight":                      "#f07075",    // - Error highlight
-    "minimap.warningHighlight":                    "#d4a83a",    // - Warning highlight
-    "minimap.findMatchHighlight":                  "#2db8b0c0",  // - Mini map Find match
-    "minimap.selectionHighlight":                  "#2db8b058",  // - Selection
+    "minimap.background":                    "#111c21",    // - Minimap bg
+    "minimap.foregroundOpacity":             "#000000FF",  // - Minimap text opacity
+    "minimap.errorHighlight":                "#f07075",    // - Error highlight
+    "minimap.warningHighlight":              "#d4a83a",    // - Warning highlight
+    "minimap.findMatchHighlight":            "#2db8b0c0",  // - Mini map Find match
+    "minimap.selectionHighlight":            "#2db8b058",  // - Selection
 
-    "minimapSlider.background":                    "#2db8b038",  // - Slider bg
-    "minimapSlider.hoverBackground":               "#2db8b050",  // - Slider hover
-    "minimapSlider.activeBackground":              "#2db8b068",  // - Slider active
+    "minimapSlider.background":              "#2db8b038",  // - Slider bg
+    "minimapSlider.hoverBackground":         "#2db8b050",  // - Slider hover
+    "minimapSlider.activeBackground":        "#2db8b068",  // - Slider active
 
-    "minimapGutter.addedBackground":               "#1fa870",    // - Minimap added (git)
-    "minimapGutter.modifiedBackground":            "#2db8b0",    // - Minimap modified (git)
-    "minimapGutter.deletedBackground":             "#b84850",    // - Minimap deleted (git)
+    "minimapGutter.addedBackground":         "#1fa870",    // - Minimap added (git)
+    "minimapGutter.modifiedBackground":      "#2db8b0",    // - Minimap modified (git)
+    "minimapGutter.deletedBackground":       "#b84850",    // - Minimap deleted (git)
 
     // --- -- - Editor Line Number - LEFT
-    "editorLineNumber.activeForeground":     "#2db8b0",    // - Active line number
-    "editorLineNumber.foreground":           "#1e3e48",    // - Line numbers
+    "editorLineNumber.activeForeground":     "#2DB8B0",    // - Active line number
+    "editorLineNumber.foreground":           "#76898F",    // - Line numbers
 
     // --- -- - Editor Suggest widget MID
-    "editorSuggestWidget.background":         "#10191f",    // - bg suggestion
-    "editorSuggestWidget.foreground":         "#ddeef0",    // - Suggestion widget text
-    "editorSuggestWidget.border":             "#1e3340",    // - Suggestion widget border
-    "editorSuggestWidget.highlightForeground":"#3dd8ce",    // - Highlighted suggestion text
-    "editorSuggestWidget.selectedBackground" :"#2db8b045",  // - Selected suggestion bg
-    "editorSuggestWidget.selectedForeground": "#ddeef0",    // - Selected suggestion text
-    "editorSuggestWidget.focusHighlightForeground": "#3dd8ce", // - Focus highlight
+    "editorSuggestWidget.background":               "#10191f",    // - bg suggestion
+    "editorSuggestWidget.foreground":               "#ddeef0",    // - Suggestion widget text
+    "editorSuggestWidget.border":                   "#1e3340",    // - Suggestion widget border
+    "editorSuggestWidget.highlightForeground":      "#3dd8ce",    // - Highlighted suggestion text
+    "editorSuggestWidget.selectedBackground":       "#2db8b045",  // - Selected suggestion bg
+    "editorSuggestWidget.selectedForeground":       "#ddeef0",    // - Selected suggestion text
+    "editorSuggestWidget.focusHighlightForeground": "#3dd8ce",    // - Focus highlight
 
     // --- -- - Editor Widgets - MID + AI
     "editorWidget.resizeBorder":             "#2db8b0",    // - Widget resize border
@@ -179,19 +204,20 @@
     "widget.shadow":                         "#00000070",  // - Widget shadow
 
     // --- -- - Editor Diff git
-    "diffEditor.insertedTextBackground":    "#2db8b020",   // - Inserted text bg
-    "diffEditor.removedTextBackground":     "#f0707518",   // - Removed text bg
-    "diffEditor.insertedLineBackground":    "#2db8b010",   // - Inserted line bg
-    "diffEditor.removedLineBackground":     "#f0707510",   // - Removed line bg
-    "diffEditor.diagonalFill":              "#1e3340",     // - Diagonal fill
+    "diffEditor.insertedTextBackground":     "#2db8b020",  // - Inserted text bg
+    "diffEditor.removedTextBackground":      "#f0707518",  // - Removed text bg
+    "diffEditor.insertedLineBackground":     "#2db8b010",  // - Inserted line bg
+    "diffEditor.removedLineBackground":      "#f0707510",  // - Removed line bg
+    "diffEditor.diagonalFill":               "#1e3340",    // - Diagonal fill
 
     // TODO: COPILOT -AI MARK: [THREE-3]-[AI]
     "input.background":                      "#111c21",    // - bg color
     "input.foreground":                      "#ddeef0",    // - Input text color
     "input.border":                          "#1e3340",    // - Input border color
-    "input.placeholderForeground":           "#3d5560",    // - Input placeholder text
+    "input.placeholderForeground":           "#7D9CA5",    // - Input placeholder text
     "focusBorder":                           "#2db8b0",    // - Border - AI and box 1 | ES
     "editorCursor.foreground":               "#3dd8ce",    // - Line point
+    "editorCursor.background":               "#10191f",    // - Block cursor text
 
     "disabledForeground":                    "#3d5560",    // - Disabled text color
     "chat.avatarBackground":                 "#1a2c35",    // - Chat avatar bg
@@ -199,14 +225,17 @@
     "icon.foreground":                       "#8aaab0",    // - Icon color
     "chat.avatarForeground":                 "#ddeef0",    // - Chat avatar text color
     "foreground":                            "#ddeef0",    // - General text color
+    "descriptionForeground":                 "#7D9CA5",    // - Description text
 
     "chat.requestBorder":                    "#1e3340",    // - Chat request border
+    "chat.linesAddedForeground":             "#1FA870",    // - Added lines in chat
     "editorWidget.foreground":               "#ddeef0",    // - AI Select text & ctrl+p
 
-    "peekViewTitleDescription.foreground":   "#2db8b0",    // - Select copilot
+    "peekViewTitleDescription.foreground":   "#2DB8B0",    // - Select copilot
     "editorGutter.addedBackground":          "#1fa870",    // - Added lines bg
     "inputOption.activeBackground":          "#2db8b050",  // - Active option bg
     "inputOption.activeForeground":          "#ddeef0",    // - Active option text
+    "inputOption.activeBorder":              "#2DB8B0",    // - Active option border
 
     // TODO: MARK: [PLUS]
     // --- -- - progress bar | LOADING
@@ -218,6 +247,9 @@
     "list.highlightForeground":              "#ddeef0",    // - Highlight text color
 
     "quickInput.background":                 "#10191f",    // - Quick input bg
+    "quickInputTitle.background":            "#10191f",    // - Quick input title bg
+    "pickerGroup.foreground":                "#2DB8B0",    // - Picker group label
+    "pickerGroup.border":                    "#1e3340",    // - Picker group divider
     "quickInput.foreground":                 "#ddeef0",    // - Quick input text
     "quickInputList.focusIconForeground":    "#ddeef0",    // - Focus icon
     "quickInputList.focusForeground":        "#ddeef0",    // - Focus text
@@ -232,7 +264,7 @@
     "panel.border":                          "#1e334060",  // - Panel border
     "panelTitle.activeBorder":               "#2db8b0",    // - Active panel title border
     "panelTitle.activeForeground":           "#ddeef0",    // - Active panel title text
-    "panelTitle.inactiveForeground":         "#3d5560",    // - Title panel
+    "panelTitle.inactiveForeground":         "#7B8B93",    // - Title panel
     "panelSection.border":                   "#1e3340",    // - Panel section border
     "panelSection.dropBackground":           "#2db8b035",  // - Panel section drop bg
     "panelSectionHeader.background":         "#152028",    // - Panel section header bg
@@ -259,7 +291,10 @@
     "terminal.ansiYellow":                   "#c8a030",    // - Terminal yellow color
     "terminalCursor.background":             "#111c21",    // - Terminal cursor bg
     "terminalCursor.foreground":             "#2db8b0",    // - Terminal cursor foreground
-    "terminal.selectionBackground":          "#2db8b070",  // - Terminal selection bg
+    "terminal.selectionBackground":          "#2DB8B050",  // - Terminal selection bg
+    "terminal.inactiveSelectionBackground":  "#2DB8B036",  // - Inactive terminal selection bg
+    "terminal.findMatchBackground":          "#2db8b070",  // - Terminal find match
+    "terminal.findMatchHighlightBackground": "#2db8b048",  // - Other terminal matches
 
     // --- -- - Notifications
     "notifications.background":              "#152028",    // - Notification bg
@@ -269,25 +304,25 @@
     "notificationCenterHeader.background":   "#1a2c35",    // - Notification center header bg
     "notificationCenterHeader.foreground":   "#2db8b0",    // - Notification center header text
     "notificationToast.border":              "#1e3340",    // - Notification toast border
-    "notificationsErrorIcon.foreground":     "#f07075",    // - Error notification icon 
-    "notificationsWarningIcon.foreground":   "#d4a83a",    // - Warning notification icon 
-    "notificationsInfoIcon.foreground":      "#2db8b0",    // - Info notification icon 
+    "notificationsErrorIcon.foreground":     "#f07075",    // - Error notification icon
+    "notificationsWarningIcon.foreground":   "#d4a83a",    // - Warning notification icon
+    "notificationsInfoIcon.foreground":      "#2db8b0",    // - Info notification icon
     "notificationLink.foreground":           "#3dd8ce",    // - Notification link color
 
     // --- -- - Editor Group & Dropdown Controls
     "dropdown.background":                   "#10191f",    // - Dropdown bg
     "dropdown.foreground":                   "#ddeef0",    // - Dropdown text color
     "dropdown.border":                       "#1e3340",    // - Dropdown border
-    "debugToolBar.background":               "#0f2230",    // - Debug bg--
+    "debugToolBar.background":               "#0f2230",    // - Debug toolbar bg
     "dropdown.listBackground":               "#152028",    // - Dropdown list bg
     "debugToolBar.border":                   "#1e3340",    // - Border debug optional
 
     // TODO: STATUS BAR MARK: - [BOTTOM]
     "statusBar.background":                  "#111c21",    // - Status bar bg
-    "statusBar.foreground":                  "#4e7585",    // - Status bar text color
-    "statusBar.debuggingBackground":         "#1a3848",    // - Status bar debugging bg___
+    "statusBar.foreground":                  "#6E8E9B",    // - Status bar text color
+    "statusBar.debuggingBackground":         "#1a3848",    // - Status bar debugging bg
     "statusBar.debuggingForeground":         "#ddeef0",    // - Status bar debugging text
-    "statusBar.noFolderBackground":          "#00000000",  // - Status bar box bg -HOVER
+    "statusBar.noFolderBackground":          "#00000000",  // - Status bar bg without folder
     "statusBarItem.hoverBackground":         "#1a2c35",    // - Status bar hover bg -Text
     "statusBar.noFolderForeground":          "#6a9098",    // - Status bar no folder text
     "statusBarItem.hoverForeground":         "#ddeef0",    // - Status bar item hover text
@@ -296,42 +331,54 @@
     "statusBarItem.remoteForeground":        "#e8f8f8",    // - Remote corner logo-ICON
     "statusBarItem.remoteHoverForeground":   "#ddeef0",    // - Hover corner logo-ICON
     "statusBarItem.prominentBackground":     "#1a3a3a",    // - Bottom box bg
+    "statusBarItem.prominentForeground":     "#ddeef0",    // - Prominent status text
 
     // --- -- - Market place VScode txt color
-    "extensionIcon.verifiedForeground":      "#2db8b0",    // - Verified icon
-    "textPreformat.foreground":              "#d4a83a",    // - Preformatted text
-    "textLink.foreground":                   "#2db8b0",    // - Link text color - Status Bar
-    "textLink.activeForeground":             "#3dd8ce",    // - Active link color - HOVER
+    "extensionIcon.verifiedForeground":         "#2db8b0",    // - Verified icon
+    "extensionButton.prominentBackground":      "#087872",    // - Install button bg
+    "extensionButton.prominentForeground":      "#FFFFFF",    // - Install button text
+    "extensionButton.prominentHoverBackground": "#075F5C",    // - Install button hover
+    "extensionBadge.remoteBackground":          "#087872",    // - Remote extension badge bg
+    "extensionBadge.remoteForeground":          "#FFFFFF",    // - Remote extension badge text
+    "textPreformat.foreground":                 "#d4a83a",    // - Preformatted text
+    "textLink.foreground":                      "#2db8b0",    // - Link text color - Status Bar
+    "textLink.activeForeground":                "#3dd8ce",    // - Active link color - HOVER
 
     // TODO: -  BG STORE VSCODE MARK:[+]
     "textBlockQuote.background":             "#111c21b8",  // - Block quote bg
     "textBlockQuote.border":                 "#1e5858",    // - Block quote border LEFT
-    "textCodeBlock.background":              "#111c21",    // - Code block bg 
+    "textCodeBlock.background":              "#111c21",    // - Code block bg
+
+    // --- -- - Welcome Page
+    "welcomePage.background":                "#10191f",    // - Welcome page bg
+    "welcomePage.tileBackground":            "#10191f",    // - Welcome tile bg
+    "welcomePage.tileHoverBackground":       "#1a2c35",    // - Welcome tile hover
+    "welcomePage.tileBorder":                "#1e3340",    // - Welcome tile border
 
     // ---- -- - LINES
-    "titleBar.border":                       "#00000000",    // - Title bar LINE TOP -T-
-    "sideBarSectionHeader.border":           "#00000000",    // - Line top bottom right or left =T=
-    "sideBar.border":                        "#1e334070",    // - LINE RIGHT & LEFT |-|
-    "editorOverviewRuler.border":            "#1e334070",    // - Overview ruler border LINE  ||-
-    "statusBar.border":                      "#00000000",    // - Status bar LINE border (Bottom)
+    "titleBar.border":                       "#00000000",  // - Title bar LINE TOP -T-
+    "sideBarSectionHeader.border":           "#00000000",  // - Line top bottom right or left =T=
+    "sideBar.border":                        "#1e334070",  // - LINE RIGHT & LEFT |-|
+    "editorOverviewRuler.border":            "#1e334070",  // - Overview ruler border LINE  ||-
+    "statusBar.border":                      "#00000000",  // - Status bar LINE border (Bottom)
 
     // ---- -- - Selection BG - ctrl+F
-    "selection.background":                        "#0e4848",   // - selection bg | AI+
+    "selection.background":                  "#2DB8B038",  // - selection bg | AI+
 
-    "editor.findMatchBackground":                  "#2db8b070", // - Find match bg ---|
-    "editor.findMatchBorder":                      "#3dd8ce",   // - Find match border
-    "editor.findMatchHighlightBackground":         "#2db8b048", // - Find match highlight bg
-    "editor.findMatchHighlightBorder":             "#2db8b090", // - Find match highlight border
-    "editor.findRangeHighlightBackground":         "#2db8b030", // - Find range highlight bg ---|
+    "editor.findMatchBackground":            "#2db8b070",  // - Find match bg
+    "editor.findMatchBorder":                "#3dd8ce",    // - Find match border
+    "editor.findMatchHighlightBackground":   "#2db8b048",  // - Find match highlight bg
+    "editor.findMatchHighlightBorder":       "#2db8b090",  // - Find match highlight border
+    "editor.findRangeHighlightBackground":   "#2db8b030",  // - Find range highlight bg
 
-    "editorOverviewRuler.findMatchForeground":     "#2db8b075", // - Mini map overview ruler ---|
-    "editorOverviewRuler.rangeHighlightForeground":"#3dd8ce70", // - Mini map overview ruler ---|
-    "editorOverviewRuler.errorForeground":         "#f07075cc", // - Error mark
-    "editorOverviewRuler.warningForeground":       "#d4a83acc", // - Warning mark
-    "editorOverviewRuler.infoForeground":          "#2db8b0cc", // - Info mark
-    "editorOverviewRuler.addedForeground":         "#1fa87090", // - Added mark (git)
-    "editorOverviewRuler.modifiedForeground":      "#2db8b090", // - Modified mark (git)
-    "editorOverviewRuler.deletedForeground":       "#b8485090", // - Deleted mark (git)
+    "editorOverviewRuler.findMatchForeground":      "#2db8b075",  // - Mini map overview ruler
+    "editorOverviewRuler.rangeHighlightForeground": "#3dd8ce70",  // - Mini map overview ruler
+    "editorOverviewRuler.errorForeground":          "#f07075cc",  // - Error mark
+    "editorOverviewRuler.warningForeground":        "#d4a83acc",  // - Warning mark
+    "editorOverviewRuler.infoForeground":           "#2db8b0cc",  // - Info mark
+    "editorOverviewRuler.addedForeground":          "#1fa87090",  // - Added mark (git)
+    "editorOverviewRuler.modifiedForeground":       "#2db8b090",  // - Modified mark (git)
+    "editorOverviewRuler.deletedForeground":        "#b8485090",  // - Deleted mark (git)
 
     // --- -- - BG message error
     "inputValidation.errorBackground":       "#f0707520",  // - Error message bg
@@ -345,26 +392,26 @@
     "inputValidation.infoBorder":            "#0d8880",    // - Info message border
 
     // --- -- - BG {} and () and []
-    "editorBracketHighlight.foreground1":    "#d4a83a",    // - Bracket highlight color 1 (amber)
-    "editorBracketHighlight.foreground2":    "#b898e8",    // - Bracket highlight color 2 (lavanda)
-    "editorBracketHighlight.foreground3":    "#2db8b0",    // - Bracket highlight color 3 (teal)
-    "editorBracketHighlight.foreground4":    "#e87850",    // - Bracket highlight color 4 (coral)
-    "editorBracketHighlight.foreground5":    "#6aaedd",    // - Bracket highlight color 5 (azul)
-    "editorBracketHighlight.foreground6":    "#3de070",    // - Bracket highlight color 6 (verde)
-    "editorBracketMatch.background":         "#2db8b022",  // - Bracket match bg
-    "editorBracketMatch.border":             "#2db8b085",  // - Bracket match border 
-    "editorBracketHighlight.unexpectedBracket.foreground": "#f07075",  // - Unexpected bracket color
+    "editorBracketHighlight.foreground1":                  "#D4A83A",    // - Bracket highlight color 1
+    "editorBracketHighlight.foreground2":                  "#B898E8",    // - Bracket highlight color 2
+    "editorBracketHighlight.foreground3":                  "#2DB8B0",    // - Bracket highlight color 3
+    "editorBracketHighlight.foreground4":                  "#E87850",    // - Bracket highlight color 4
+    "editorBracketHighlight.foreground5":                  "#6AAEDD",    // - Bracket highlight color 5
+    "editorBracketHighlight.foreground6":                  "#3DE070",    // - Bracket highlight color 6
+    "editorBracketMatch.background":                       "#2db8b022",  // - Bracket match bg
+    "editorBracketMatch.border":                           "#2db8b085",  // - Bracket match border
+    "editorBracketHighlight.unexpectedBracket.foreground": "#f07075",    // - Unexpected bracket color
 
     // TODO: INLAY HINTS | VSCODE FEATURES MARK: [MODERN]
-    "editorInlayHint.background":            "#111c2160",  // - Inlay hint bg (subtle teal tint)
-    "editorInlayHint.foreground":            "#4e7585",    // - Inlay hint text
-    "editorInlayHint.typeForeground":        "#2db8b0",    // - Inlay hint type text (teal, types are distinct)
+    "editorInlayHint.background":            "#111c2160",  // - Inlay hint bg
+    "editorInlayHint.foreground":            "#6E8E9B",    // - Inlay hint text
+    "editorInlayHint.typeForeground":        "#2db8b0",    // - Inlay hint type text
     "editorInlayHint.typeBackground":        "#0d383860",  // - Inlay hint type bg
-    "editorInlayHint.parameterForeground":   "#9870c8",    // - Inlay hint parameter text (soft purple, params stand out)
+    "editorInlayHint.parameterForeground":   "#9D77CB",    // - Inlay hint parameter text
     "editorInlayHint.parameterBackground":   "#281830a0",  // - Inlay hint parameter bg
-    
+
     // --- -- - Code Lens, Light Bulb & Editor Cues
-    "editorCodeLens.foreground":             "#3d5560",    // - Code lens text
+    "editorCodeLens.foreground":             "#7D9CA5",    // - Code lens text
     "editorLightBulb.foreground":            "#d4a83a",    // - Quick fix bulb
     "editorLightBulbAutoFix.foreground":     "#1fa870",    // - Auto-fix bulb
     "editorLightBulbAi.foreground":          "#2db8b0",    // - AI fix bulb
@@ -377,41 +424,43 @@
     "editorStickyScroll.background":         "#10191f",    // - Sticky scroll bg
     "editorStickyScroll.border":             "#1e3340",    // - Sticky scroll border
     "editorStickyScroll.shadow":             "#00000092",  // - Sticky scroll shadow
-    
+
     // --- -- - Testing
     "testing.iconFailed":                    "#f07075",    // - Test failed icon
     "testing.iconErrored":                   "#d4a83a",    // - Test errored icon
-    "testing.iconPassed":                    "#1fa870",    // - Test passed icon (verde — semántico)
+    "testing.iconPassed":                    "#1fa870",    // - Test passed icon
     "testing.iconQueued":                    "#d4a83a",    // - Test queued icon
-    "testing.iconSkipped":                   "#5a7880",    // - Test skipped icon
-    "testing.iconUnset":                     "#3d5560",    // - Test unset icon
+    "testing.iconSkipped":                   "#7D9CA5",    // - Test skipped icon
+    "testing.iconUnset":                     "#7D9CA5",    // - Test unset icon
     "testing.peekBorder":                    "#2db8b0",    // - Test peek border
     "testing.peekHeaderBackground":          "#10191f",    // - Test peek header bg
     "testing.message.error.lineBackground":  "#f0707528",  // - Test error line bg
-    
+
     // --- -- - Merge Conflicts
-    "merge.currentHeaderBackground":         "#2db8b038",  // - Current header bg
-    "merge.currentContentBackground":        "#2db8b018",  // - Current content bg
-    "merge.incomingHeaderBackground":        "#6aaedd38",  // - Incoming header bg (azul, distingue)
-    "merge.incomingContentBackground":       "#6aaedd18",  // - Incoming content bg
-    "merge.border":                          "#2db8b0",    // - Merge border
-    "merge.commonContentBackground":         "#d4a83a18",  // - Common content bg
-    "merge.commonHeaderBackground":          "#d4a83a38",  // - Common header bg
+    "merge.currentHeaderBackground":                "#2db8b038",  // - Current header bg
+    "merge.currentContentBackground":               "#2db8b018",  // - Current content bg
+    "merge.incomingHeaderBackground":               "#6aaedd38",  // - Incoming header bg
+    "merge.incomingContentBackground":              "#6aaedd18",  // - Incoming content bg
+    "merge.border":                                 "#2db8b0",    // - Merge border
+    "merge.commonContentBackground":                "#d4a83a18",  // - Common content bg
+    "merge.commonHeaderBackground":                 "#d4a83a38",  // - Common header bg
+    "mergeEditor.conflict.unhandledFocused.border": "#d4a83a",    // - Unresolved conflict border
+    "mergeEditor.conflict.handledFocused.border":   "#7D9CA5",    // - Resolved conflict border
 
     // --- -- - Symbol Icons
     "symbolIcon.arrayForeground":            "#d4a83a",    // - Array icon
     "symbolIcon.booleanForeground":          "#e87850",    // - Boolean icon
     "symbolIcon.classForeground":            "#2db8b0",    // - Class icon
     "symbolIcon.colorForeground":            "#b898e8",    // - Color icon
-    "symbolIcon.constantForeground":         "#3dd8ce",    // - Constant icon (teal brillante)
-    "symbolIcon.constructorForeground":      "#6aaedd",    // - Constructor icon (azul)
+    "symbolIcon.constantForeground":         "#3dd8ce",    // - Constant icon
+    "symbolIcon.constructorForeground":      "#6aaedd",    // - Constructor icon
     "symbolIcon.enumeratorForeground":       "#d4a83a",    // - Enumerator icon
     "symbolIcon.enumeratorMemberForeground": "#2db8b0",    // - Enumerator member icon
     "symbolIcon.eventForeground":            "#f07075",    // - Event icon
     "symbolIcon.fieldForeground":            "#6aaedd",    // - Field icon
     "symbolIcon.fileForeground":             "#ddeef0",    // - File icon
     "symbolIcon.folderForeground":           "#d4a83a",    // - Folder icon
-    "symbolIcon.functionForeground":         "#6aaedd",    // - Function icon (azul, distingue de teal)
+    "symbolIcon.functionForeground":         "#6aaedd",    // - Function icon
     "symbolIcon.interfaceForeground":        "#2db8b0",    // - Interface icon
     "symbolIcon.keyForeground":              "#b898e8",    // - Key icon
     "symbolIcon.keywordForeground":          "#2db8b0",    // - Keyword icon
@@ -435,6 +484,8 @@
 
     // --- -- - TODO: Settings UI | Additional MARK:[2.0]
     "settings.headerForeground":             "#ddeef0",    // - Settings headers
+    "settings.rowHoverBackground":           "#1a2c35",    // - Setting row hover
+    "settings.focusedRowBackground":         "#1e3a44",    // - Focused setting bg
     "settings.modifiedItemIndicator":        "#2db8b0",    // - Modified setting
     "settings.dropdownBackground":           "#10191f",    // - Dropdown bg
     "settings.dropdownForeground":           "#ddeef0",    // - Dropdown text
@@ -452,7 +503,9 @@
 
     // --- -- - Editor Diagnostics (squiggles)
     "editorError.foreground":                "#f07075",    // - Error squiggle
+    "editorError.border":                    "#00000000",  // - Error border
     "editorWarning.foreground":              "#d4a83a",    // - Warning squiggle
+    "editorWarning.border":                  "#00000000",  // - Warning border
     "editorInfo.foreground":                 "#2db8b0",    // - Info squiggle
     "editorHint.foreground":                 "#2db8b0",    // - Hint squiggle
 
@@ -465,12 +518,12 @@
     "charts.foreground":                     "#ddeef0",    // - Chart text
     "charts.lines":                          "#1e3340",    // - Chart lines
     "charts.red":                            "#f07075",    // - Chart RED
-    "charts.blue":                           "#2db8b0",    // - Chart TEAL
+    "charts.blue":                           "#2db8b0",    // - Chart --- -- -
     "charts.yellow":                         "#d4a83a",    // - Chart YELLOW
     "charts.green":                          "#1fa870",    // - Chart GREEN
     "charts.orange":                         "#e87850",    // - Chart orange
     "charts.purple":                         "#b898e8",    // - Chart purple
-    
+
     // --- -- - Editor Groups
     "editorGroup.border":                    "#1e3340",    // - Group border
     "sash.hoverBorder":                      "#2db8b0",
@@ -478,99 +531,119 @@
     "editorGroup.emptyBackground":           "#0c1519",    // - Empty group
     "editorGroup.focusedEmptyBorder":        "#2db8b0",    // - Focused empty border
     "editorGroupHeader.noTabsBackground":    "#111c21",    // - No tabs bg
-    
+
     // --- -- - Peek View - f12
-    "peekView.border":                         "#2db8b0",  // - Peek view border
-    "peekViewEditor.background":               "#10191f",  // - Peek editor bg
-    "peekViewEditor.matchHighlightBackground": "#2db8b038",// - Match highlight
-    "peekViewEditor.matchHighlightBorder":     "#2db8b0",  // - Match border
-    "peekViewEditorGutter.background":         "#10191f",  // - Peek gutter
-    "peekViewResult.background":               "#111c21",  // - Peek result bg
-    "peekViewResult.fileForeground":           "#ddeef0",  // - File text
-    "peekViewResult.lineForeground":           "#5a7880",  // - Line text
-    "peekViewResult.matchHighlightBackground": "#2db8b038",// - Result highlight
-    "peekViewResult.selectionBackground":      "#1e3340",  // - Selection bg
-    "peekViewResult.selectionForeground":      "#ddeef0",  // - Selection text
-    "peekViewTitle.background":                "#0c1519",  // - Title bg
-    "peekViewTitleLabel.foreground":           "#ddeef0",  // - Title text
-    
+    "peekView.border":                         "#2db8b0",    // - Peek view border
+    "peekViewEditor.background":               "#10191f",    // - Peek editor bg
+    "peekViewEditor.matchHighlightBackground": "#2db8b038",  // - Match highlight
+    "peekViewEditor.matchHighlightBorder":     "#2db8b0",    // - Match border
+    "peekViewEditorGutter.background":         "#10191f",    // - Peek gutter
+    "peekViewResult.background":               "#111c21",    // - Peek result bg
+    "peekViewResult.fileForeground":           "#ddeef0",    // - File text
+    "peekViewResult.lineForeground":           "#738C93",    // - Line text
+    "peekViewResult.matchHighlightBackground": "#2db8b038",  // - Result highlight
+    "peekViewResult.selectionBackground":      "#1e3340",    // - Selection bg
+    "peekViewResult.selectionForeground":      "#ddeef0",    // - Selection text
+    "peekViewTitle.background":                "#0c1519",    // - Title bg
+    "peekViewTitleLabel.foreground":           "#ddeef0",    // - Title text
+
     // --- -- - Debug
-    "debugIcon.pauseForeground":             "#d4a83a",    // - Pause debug--
-    "debugIcon.stopForeground":              "#f07075",    // - Stop debug --
-    "debugIcon.restartForeground":           "#2db8b0",    // - Restart --
+    "debugIcon.pauseForeground":             "#d4a83a",    // - Pause debugging
+    "debugIcon.stopForeground":              "#f07075",    // - Stop debugging
+    "debugConsole.errorForeground":          "#F48771",    // - Debug console error text
+    "debugIcon.restartForeground":           "#2db8b0"     // - Restart debugging
   },
 
   "semanticTokenColors": {
     // --- Namespaces & Modules
-    "namespace": { "foreground": "#e87850", "fontStyle": "italic" },
+    "namespace": { "foreground": "#E87850", "fontStyle": "italic" },
     // --- Types & Structures
-    "class": { "foreground": "#2db8b0", "fontStyle": "bold" },
-    "enum": { "foreground": "#d4a83a", "fontStyle": "bold" },
-    "interface": { "foreground": "#3dd8ce", "fontStyle": "bold italic" },
-    "struct": { "foreground": "#2db8b0", "fontStyle": "bold" },
-    "typeParameter": { "foreground": "#c898e8", "fontStyle": "italic" },
-    "type": { "foreground": "#2ab8b0", "fontStyle": "bold" },
+    "class": { "foreground": "#90B0EF", "fontStyle": "bold" },
+    "enum": { "foreground": "#D4A83A", "fontStyle": "bold" },
+    "interface": { "foreground": "#3DD8CE", "fontStyle": "bold italic" },
+    "struct": { "foreground": "#90B0EF", "fontStyle": "bold" },
+    "typeParameter": { "foreground": "#C898E8", "fontStyle": "italic" },
+    "type": { "foreground": "#90B0EF", "fontStyle": "bold" },
     // --- Variables & Properties
-    "parameter": { "foreground": "#e07850", "fontStyle": "italic" },
-    "variable": "#98bcc0",
-    "variable.readonly": { "foreground": "#6aaedd", "fontStyle": "italic" },
-    "variable.defaultLibrary": { "foreground": "#3de070", "fontStyle": "bold" },
-    "property": "#6aaedd",
-    "property.readonly": { "foreground": "#6aaedd", "fontStyle": "italic" },
-    "enumMember": { "foreground": "#3de070", "fontStyle": "bold" },
+    "parameter": { "foreground": "#DDEEF0", "fontStyle": "italic" },
+    "variable": "#DDEEF0",
+    "variable.readonly": { "foreground": "#DDEEF0", "fontStyle": "italic" },
+    "variable.defaultLibrary": { "foreground": "#3DE070", "fontStyle": "bold" },
+    "property": "#6AAEDD",
+    "property.readonly": { "foreground": "#6AAEDD", "fontStyle": "italic" },
+    "enumMember": { "foreground": "#3DE070", "fontStyle": "bold" },
     // --- Functions & Events
-    "event": { "foreground": "#f07075", "fontStyle": "italic" },
-    "function": { "foreground": "#2db8b0", "fontStyle": "bold" },
-    "method": { "foreground": "#3dd8ce", "fontStyle": "bold" },
+    "event": { "foreground": "#F07075", "fontStyle": "italic" },
+    "function": { "foreground": "#09CAC7", "fontStyle": "bold" },
+    "method": { "foreground": "#09CAC7", "fontStyle": "bold" },
     // --- Special
-    "macro": { "foreground": "#c898e8", "fontStyle": "bold italic" },
-    "decorator": { "foreground": "#6aaedd", "fontStyle": "bold" },
-    "label": { "foreground": "#e87850" },
+    "macro": { "foreground": "#C898E8", "fontStyle": "bold italic" },
+    "decorator": { "foreground": "#6AAEDD", "fontStyle": "bold" },
+    "label": { "foreground": "#E87850" },
+    // --- Comments, literals & keywords
+    "comment": { "foreground": "#7E9DA6", "fontStyle": "italic" },
+    "string": "#A3D686",
+    "number": { "foreground": "#EDBC42", "fontStyle": "bold" },
+    "regexp": "#3DE070",
+    "keyword": { "foreground": "#E87850", "fontStyle": "bold" },
+    "selfKeyword": { "foreground": "#F07075", "fontStyle": "italic" },
     // --- TOML (Even Better TOML, when "evenBetterToml.semanticTokens" is on)
-    "tomlTableKey": "#c898e8",
-    "tomlArrayKey": "#e87850"
+    "tomlTableKey": "#C898E8",
+    "tomlArrayKey": "#E87850"
   },
 
   "tokenColors": [
     // ===== COMMENTS =====
     {
       "name": "Comment — Line",
-      "scope": ["comment.line", "punctuation.definition.comment"],
-      "settings": { "fontStyle": "italic", "foreground": "#2e5060" }
+      "scope": ["comment.line", "punctuation.definition.comment", "comment"],
+      "settings": { "fontStyle": "italic", "foreground": "#7E9DA6" }
     },
     {
       "name": "Comment — Block",
       "scope": "comment.block",
-      "settings": { "fontStyle": "italic", "foreground": "#2e5060" }
+      "settings": { "fontStyle": "italic", "foreground": "#7E9DA6" }
     },
     {
       "name": "Comment — Documentation",
       "scope": ["comment.block.documentation", "comment.line.documentation"],
-      "settings": { "fontStyle": "italic bold", "foreground": "#3a6070" }
+      "settings": { "fontStyle": "italic bold", "foreground": "#7E9DA6" }
     },
-    
+    {
+      "name": "Comment — TODO / FIXME / NOTE",
+      "scope": [
+        "comment.line.todo",
+        "comment.line.fixme",
+        "keyword.codetag.notation"
+      ],
+      "settings": {
+        "foreground": "#D4A83A",
+        "fontStyle": "bold italic"
+      }
+    },
+
     // ===== Astro =======
     {
       "name": "Astro String Quoted",
       "scope": ["string.quoted.astro"],
       "settings": {
-      "foreground": "#2db8b0"
+        "foreground": "#A3D686"
       }
     },
     {
       "name": "Astro Source",
       "scope": ["source.astro"],
       "settings": {
-      "foreground": "#ddeef0"
+        "foreground": "#DDEEF0"
       }
     },
-    
+
     // ===== KEYWORDS & STORAGE =====
     {
       "name": "Keywords Control",
-      "scope": ["keyword.control"],
+      "scope": ["keyword.control", "keyword"],
       "settings": {
-        "foreground": "#e87850",
+        "foreground": "#E87850",
         "fontStyle": "bold"
       }
     },
@@ -578,7 +651,7 @@
       "name": "Keywords Control Flow",
       "scope": ["keyword.control.flow", "keyword.control.conditional", "keyword.control.loop"],
       "settings": {
-        "foreground": "#e87850",
+        "foreground": "#E87850",
         "fontStyle": "bold"
       }
     },
@@ -586,22 +659,27 @@
       "name": "Keywords Control New",
       "scope": ["keyword.control.new", "keyword.operator.new"],
       "settings": {
-        "foreground": "#f07075",
+        "foreground": "#E87850",
         "fontStyle": "bold"
       }
     },
     {
       "name": "Keywords Import/Export",
-      "scope": ["keyword.control.import", "keyword.control.export", "keyword.control.from"],
+      "scope": [
+        "keyword.control.import",
+        "keyword.control.export",
+        "keyword.control.from",
+        "keyword.control.as"
+      ],
       "settings": {
-        "foreground": "#8aaab0"
+        "foreground": "#8AAAB0"
       }
     },
     {
       "name": "Keywords Async/Await",
       "scope": ["keyword.control.async", "keyword.control.await"],
       "settings": {
-        "foreground": "#3dd8ce",
+        "foreground": "#3DD8CE",
         "fontStyle": "bold italic"
       }
     },
@@ -609,14 +687,21 @@
       "name": "Keywords Other",
       "scope": ["keyword.other"],
       "settings": {
-        "foreground": "#d4a83a"
+        "foreground": "#E87850"
       }
     },
     {
       "name": "Storage Type",
-      "scope": ["storage.type"],
+      "scope": [
+        "storage.type",
+        "storage.type.class",
+        "storage.type.function",
+        "storage.type.interface",
+        "storage.type.enum",
+        "storage.type.namespace"
+      ],
       "settings": {
-        "foreground": "#d4a83a",
+        "foreground": "#E87850",
         "fontStyle": "bold"
       }
     },
@@ -624,28 +709,28 @@
       "name": "Storage Type Annotation",
       "scope": ["storage.type.annotation"],
       "settings": {
-        "foreground": "#c870a0"
+        "foreground": "#CE80AA"
       }
     },
     {
       "name": "Storage Type Generic",
       "scope": ["storage.type.generic"],
       "settings": {
-        "foreground": "#e89858"
+        "foreground": "#E89858"
       }
     },
     {
       "name": "Storage Type Function Arrow",
       "scope": ["storage.type.function.arrow"],
       "settings": {
-        "foreground": "#7a9098"
+        "foreground": "#879BA2"
       }
     },
     {
       "name": "Storage Modifier",
       "scope": ["storage.modifier"],
       "settings": {
-        "foreground": "#e87850",
+        "foreground": "#E87850",
         "fontStyle": "italic"
       }
     },
@@ -653,23 +738,23 @@
       "name": "Storage Modifier Import",
       "scope": ["storage.modifier.import"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#2DB8B0"
       }
     },
-    
+
     // ===== OPERATORS & PUNCTUATION =====
     {
       "name": "Keyword Operator",
-      "scope": ["keyword.operator"],
+      "scope": ["keyword.operator", "keyword.operator.arithmetic", "keyword.operator.bitwise"],
       "settings": {
-        "foreground": "#5a8898"
+        "foreground": "#789EAB"
       }
     },
     {
       "name": "Keyword Operator Assignment",
       "scope": ["keyword.operator.assignment"],
       "settings": {
-        "foreground": "#5a8898",
+        "foreground": "#789EAB",
         "fontStyle": "bold"
       }
     },
@@ -677,14 +762,14 @@
       "name": "Keyword Operator Expression",
       "scope": ["keyword.operator.expression"],
       "settings": {
-        "foreground": "#e87850"
+        "foreground": "#E87850"
       }
     },
     {
       "name": "Keyword Operator Logical",
       "scope": ["keyword.operator.logical"],
       "settings": {
-        "foreground": "#c898e8",
+        "foreground": "#C898E8",
         "fontStyle": "bold"
       }
     },
@@ -692,28 +777,28 @@
       "name": "Keyword Operator Comparison",
       "scope": ["keyword.operator.comparison"],
       "settings": {
-        "foreground": "#c898e8"
+        "foreground": "#C898E8"
       }
     },
     {
       "name": "Keyword Operator Rest/Spread",
       "scope": ["keyword.operator.rest", "keyword.operator.spread"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#2DB8B0"
       }
     },
     {
       "name": "Keyword Operator Type Annotation",
       "scope": ["keyword.operator.type.annotation"],
       "settings": {
-        "foreground": "#7a9098"
+        "foreground": "#879BA2"
       }
     },
     {
       "name": "Keyword Operator Ternary",
       "scope": ["keyword.operator.ternary"],
       "settings": {
-        "foreground": "#e87850"
+        "foreground": "#E87850"
       }
     },
     {
@@ -728,40 +813,47 @@
         "punctuation.section",
         "punctuation.separator",
         "punctuation.separator.dot-access",
-        "punctuation.terminator.statement"
+        "punctuation.terminator.statement",
+        "punctuation",
+        "punctuation.section.block"
       ],
       "settings": {
-        "foreground": "#3a6878"
+        "foreground": "#7E9DA7"
       }
     },
     {
       "name": "Punctuation Definition Annotation",
       "scope": ["punctuation.definition.annotation"],
       "settings": {
-        "foreground": "#c870a0"
+        "foreground": "#CE80AA"
       }
     },
-    
+
     // ===== VARIABLES =====
     {
       "name": "Variables General",
-      "scope": ["variable.other", "variable.object.property"],
+      "scope": ["variable.other", "variable.object.property", "variable", "variable.other.readwrite"],
       "settings": {
-        "foreground": "#e89858"
+        "foreground": "#DDEEF0"
       }
     },
     {
       "name": "Block Level Variables",
       "scope": ["meta.block variable.other"],
       "settings": {
-        "foreground": "#c0d8dc"
+        "foreground": "#DDEEF0"
       }
     },
     {
       "name": "Variables Constant",
-      "scope": ["variable.other.constant"],
+      "scope": [
+        "variable.other.constant",
+        "variable.other.declaration",
+        "support.variable.property.const",
+        "constant.other.caps"
+      ],
       "settings": {
-        "foreground": "#3dd8ce",
+        "foreground": "#DDEEF0",
         "fontStyle": "bold"
       }
     },
@@ -769,29 +861,34 @@
       "name": "Variables Read-only",
       "scope": ["variable.other.readonly"],
       "settings": {
-        "foreground": "#6aaedd"
+        "foreground": "#DDEEF0"
       }
     },
     {
       "name": "Variables Macro Argument",
       "scope": ["variable.other.macro.argument"],
       "settings": {
-        "foreground": "#c898e8"
+        "foreground": "#C898E8"
       }
     },
     {
       "name": "Variables Parameter",
       "scope": ["variable.parameter", "variable.parameter.probably"],
       "settings": {
-        "foreground": "#6aaedd",
+        "foreground": "#DDEEF0",
         "fontStyle": "italic"
       }
     },
     {
       "name": "Variables Language",
-      "scope": ["variable.language"],
+      "scope": [
+        "variable.language",
+        "variable.language.this",
+        "variable.language.self",
+        "variable.language.super"
+      ],
       "settings": {
-        "foreground": "#f07075",
+        "foreground": "#F07075",
         "fontStyle": "bold italic"
       }
     },
@@ -799,16 +896,16 @@
       "name": "Variables Destructuring",
       "scope": ["meta.object.property", "meta.object-binding-pattern-variable"],
       "settings": {
-        "foreground": "#6aaedd"
+        "foreground": "#6AAEDD"
       }
     },
-    
+
     // ===== FUNCTIONS & METHODS =====
     {
       "name": "Function Names",
       "scope": ["entity.name.function"],
       "settings": {
-        "foreground": "#2db8b0",
+        "foreground": "#09CAC7",
         "fontStyle": "bold"
       }
     },
@@ -816,7 +913,7 @@
       "name": "Method Names",
       "scope": ["entity.name.method"],
       "settings": {
-        "foreground": "#3dd8ce",
+        "foreground": "#09CAC7",
         "fontStyle": "bold"
       }
     },
@@ -824,82 +921,109 @@
       "name": "Constructor Function",
       "scope": ["entity.name.function.constructor"],
       "settings": {
-        "foreground": "#e87850",
+        "foreground": "#E87850",
         "fontStyle": "bold"
       }
     },
     {
       "name": "Meta Function Call",
-      "scope": ["meta.function-call"],
+      "scope": ["meta.function-call", "meta.function-call.generic"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#09CAC7"
       }
     },
     {
       "name": "Meta Definition Function",
       "scope": ["meta.definition.function"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#09CAC7"
       }
     },
     {
       "name": "Meta Definition Method",
       "scope": ["meta.definition.method"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#09CAC7"
       }
     },
     {
       "name": "Meta Definition Property",
-      "scope": ["meta.definition.property"],
+      "scope": [
+        "meta.definition.property",
+        "meta.object.member",
+        "support.variable.property",
+        "meta.property.object"
+      ],
       "settings": {
-        "foreground": "#98bcc0"
+        "foreground": "#98BCC0"
       }
     },
-    
+
     // ===== STRINGS & TEMPLATES =====
     {
       "name": "String Quoted",
-      "scope": ["string.quoted.single", "string.quoted.double"],
+      "scope": [
+        "string.quoted.single",
+        "string.quoted.double",
+        "string.quoted",
+        "string",
+        "string.quoted.double.html",
+        "string.quoted.single.html"
+      ],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#A3D686"
       }
     },
     {
       "name": "String Template",
-      "scope": ["string.template"],
+      "scope": ["string.template", "punctuation.definition.template-expression"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#A3D686"
       }
     },
     {
       "name": "Template Literal Expressions",
-      "scope": ["meta.template.expression"],
+      "scope": [
+        "meta.template.expression",
+        "punctuation.definition.template-expression.begin",
+        "punctuation.definition.template-expression.end"
+      ],
       "settings": {
-        "foreground": "#e87850"
+        "foreground": "#E87850"
       }
     },
     {
       "name": "String Regex",
       "scope": ["string.regexp"],
       "settings": {
-        "foreground": "#3de070"
+        "foreground": "#3DE070"
+      }
+    },
+    {
+      "name": "Regex — Group / Quantifier",
+      "scope": [
+        "keyword.operator.quantifier.regexp",
+        "punctuation.definition.group.regexp",
+        "keyword.operator.or.regexp"
+      ],
+      "settings": {
+        "foreground": "#EDBC42"
       }
     },
     {
       "name": "String Other Link",
       "scope": ["string.other.link"],
       "settings": {
-        "foreground": "#3dd8ce"
+        "foreground": "#3DD8CE"
       }
     },
-    
+
     // ===== NUMBERS & CONSTANTS =====
     {
       "name": "Constant Numeric",
       "scope": ["constant.numeric"],
       "settings": {
-        "foreground": "#6aaedd",
+        "foreground": "#EDBC42",
         "fontStyle": "bold"
       }
     },
@@ -907,47 +1031,47 @@
       "name": "Constant Language",
       "scope": ["constant.language"],
       "settings": {
-        "foreground": "#3dd8ce",
+        "foreground": "#3DD8CE",
         "fontStyle": "bold"
       }
     },
     {
       "name": "Constant Other Variable",
-      "scope": ["constant.other.variable"],
+      "scope": ["constant.other.variable", "support.constant", "constant.other"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#DDEEF0"
       }
     },
     {
       "name": "Constant Character Escape",
       "scope": ["constant.character.escape"],
       "settings": {
-        "foreground": "#3de070"
+        "foreground": "#3DE070"
       }
     },
-    
+
     // ===== CLASSES & TYPES =====
     {
       "name": "Entity Name Tag",
-      "scope": ["entity.name.tag"],
+      "scope": ["entity.name.tag", "punctuation.definition.tag"],
       "settings": {
-        "foreground": "#e04868",
+        "foreground": "#E7748C",
         "fontStyle": "bold"
       }
     },
     {
       "name": "Entity Name Type",
-      "scope": ["entity.name.type"],
+      "scope": ["entity.name.type", "entity.name.type.alias", "support.type", "meta.type.annotation"],
       "settings": {
-        "foreground": "#e89858",
+        "foreground": "#90B0EF",
         "fontStyle": "bold"
       }
     },
     {
       "name": "Entity Name Type Class",
-      "scope": ["entity.name.type.class"],
+      "scope": ["entity.name.type.class", "entity.name.class", "entity.other.inherited-class"],
       "settings": {
-        "foreground": "#e89858",
+        "foreground": "#90B0EF",
         "fontStyle": "bold"
       }
     },
@@ -955,7 +1079,7 @@
       "name": "Entity Name Type Interface",
       "scope": ["entity.name.type.interface"],
       "settings": {
-        "foreground": "#3dd8ce",
+        "foreground": "#3DD8CE",
         "fontStyle": "bold"
       }
     },
@@ -963,7 +1087,7 @@
       "name": "Entity Name Type Enum",
       "scope": ["entity.name.type.enum"],
       "settings": {
-        "foreground": "#d4a83a",
+        "foreground": "#D4A83A",
         "fontStyle": "bold"
       }
     },
@@ -971,37 +1095,37 @@
       "name": "Entity Name Type Module",
       "scope": ["entity.name.type.module"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#2DB8B0"
       }
     },
     {
       "name": "Entity Other",
       "scope": ["entity.other"],
       "settings": {
-        "foreground": "#e89858"
+        "foreground": "#90B0EF"
       }
     },
     {
       "name": "Entity Other Attribute Name",
       "scope": ["entity.other.attribute-name"],
       "settings": {
-        "foreground": "#e87850"
+        "foreground": "#E87850"
       }
     },
     {
       "name": "Entity Scope Name",
       "scope": ["entity.scope.name"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#2DB8B0"
       }
     },
-    
+
     // ===== SUPPORT TYPES =====
     {
       "name": "Support Type Primitive",
       "scope": ["support.type.primitive"],
       "settings": {
-        "foreground": "#e87850",
+        "foreground": "#E87850",
         "fontStyle": "bold"
       }
     },
@@ -1009,14 +1133,14 @@
       "name": "Support Type Property Name",
       "scope": ["support.type.property-name"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#2DB8B0"
       }
     },
     {
       "name": "Support Type Builtin",
       "scope": ["support.type.builtin"],
       "settings": {
-        "foreground": "#e87850",
+        "foreground": "#E87850",
         "fontStyle": "bold"
       }
     },
@@ -1024,37 +1148,37 @@
       "name": "Support Function",
       "scope": ["support.function"],
       "settings": {
-        "foreground": "#d4a83a"
+        "foreground": "#09CAC7"
       }
     },
     {
       "name": "Support Class",
       "scope": ["support.class"],
       "settings": {
-        "foreground": "#e89858"
+        "foreground": "#90B0EF"
       }
     },
-    
+
     // ===== META =====
     {
       "name": "Meta Brace",
-      "scope": ["meta.brace"],
+      "scope": ["meta.brace", "meta.brace.square", "meta.brace.round"],
       "settings": {
-        "foreground": "#7a9098"
+        "foreground": "#879BA2"
       }
     },
     {
       "name": "Meta Definition Variable",
       "scope": ["meta.definition.variable"],
       "settings": {
-        "foreground": "#98bcc0"
+        "foreground": "#DDEEF0"
       }
     },
     {
       "name": "Meta Import",
       "scope": ["meta.import"],
       "settings": {
-        "foreground": "#c0d8dc"
+        "foreground": "#C0D8DC"
       }
     },
     {
@@ -1075,60 +1199,74 @@
         "meta.import string.quoted.double.ts"
       ],
       "settings": {
-        "foreground": "#e87850"
+        "foreground": "#E87850"
       }
     },
     {
       "name": "Meta Object Literal Key",
       "scope": ["meta.object-literal.key"],
       "settings": {
-        "foreground": "#3dd8ce"
+        "foreground": "#3DD8CE"
       }
     },
-    
+
     // ===== CSS SPECIFIC =====
     {
       "name": "CSS Selector",
       "scope": ["entity.name.tag.css", "entity.other.attribute-name.class.css"],
       "settings": {
-        "foreground": "#e87850"
+        "foreground": "#E87850"
       }
     },
     {
       "name": "CSS Property Name",
       "scope": ["support.type.property-name.css"],
       "settings": {
-        "foreground": "#c870a0"
+        "foreground": "#CE80AA"
       }
     },
     {
       "name": "CSS Property Value",
-      "scope": ["support.constant.property-value.css"],
+      "scope": [
+        "support.constant.property-value.css",
+        "support.function.transform.css",
+        "constant.other.color.rgb-value.css",
+        "support.function.misc.css"
+      ],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#2DB8B0"
       }
     },
     {
       "name": "CSS ID Selector",
       "scope": ["entity.other.attribute-name.id.css"],
       "settings": {
-        "foreground": "#3dd8ce"
+        "foreground": "#3DD8CE"
       }
     },
     {
       "name": "CSS Pseudo Class",
       "scope": ["entity.other.attribute-name.pseudo-class.css"],
       "settings": {
-        "foreground": "#c898e8"
+        "foreground": "#C898E8"
       }
     },
-    
+    {
+      "name": "CSS — Units",
+      "scope": [
+        "keyword.other.unit"
+      ],
+      "settings": {
+        "foreground": "#E87850"
+      }
+    },
+
     // ===== JSON SPECIFIC =====
     {
       "name": "JSON Key - Level 0",
       "scope": ["support.type.property-name.json"],
       "settings": {
-        "foreground": "#e87850"
+        "foreground": "#E87850"
       }
     },
     {
@@ -1137,7 +1275,7 @@
         "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
       ],
       "settings": {
-        "foreground": "#c898e8"
+        "foreground": "#C898E8"
       }
     },
     {
@@ -1146,23 +1284,23 @@
         "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
       ],
       "settings": {
-        "foreground": "#6aaedd"
+        "foreground": "#6AAEDD"
       }
     },
     {
       "name": "JSON String",
       "scope": ["string.quoted.double.json"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#A3D686"
       }
     },
-    
+
     // ===== YAML SPECIFIC =====
     {
       "name": "YAML Key",
       "scope": ["entity.name.tag.yaml"],
       "settings": {
-        "foreground": "#e87850"
+        "foreground": "#E87850"
       }
     },
 
@@ -1171,7 +1309,7 @@
       "name": "TOML Table Name — [table]",
       "scope": ["support.type.property-name.table.toml"],
       "settings": {
-        "foreground": "#c898e8",
+        "foreground": "#C898E8",
         "fontStyle": "bold"
       }
     },
@@ -1179,7 +1317,7 @@
       "name": "TOML Array of Tables Name — [[table]]",
       "scope": ["support.type.property-name.array.toml"],
       "settings": {
-        "foreground": "#e87850",
+        "foreground": "#E87850",
         "fontStyle": "bold"
       }
     },
@@ -1187,7 +1325,7 @@
       "name": "TOML Key",
       "scope": ["support.type.property-name.toml"],
       "settings": {
-        "foreground": "#6aaedd"
+        "foreground": "#6AAEDD"
       }
     },
     {
@@ -1199,7 +1337,7 @@
         "string.quoted.triple.literal.block.toml"
       ],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#A3D686"
       }
     },
     {
@@ -1214,14 +1352,14 @@
         "constant.numeric.nan.toml"
       ],
       "settings": {
-        "foreground": "#d4a83a"
+        "foreground": "#EDBC42"
       }
     },
     {
       "name": "TOML Boolean",
       "scope": ["constant.language.boolean.toml"],
       "settings": {
-        "foreground": "#3dd8ce",
+        "foreground": "#3DD8CE",
         "fontStyle": "italic"
       }
     },
@@ -1234,14 +1372,14 @@
         "constant.other.time.time.toml"
       ],
       "settings": {
-        "foreground": "#3de070"
+        "foreground": "#3DE070"
       }
     },
     {
       "name": "TOML Escape",
       "scope": ["constant.character.escape.toml"],
       "settings": {
-        "foreground": "#3de070"
+        "foreground": "#3DE070"
       }
     },
     {
@@ -1257,24 +1395,24 @@
         "punctuation.eq.toml"
       ],
       "settings": {
-        "foreground": "#3a6878"
+        "foreground": "#7E9DA7"
       }
     },
     {
       "name": "TOML Schema Directive — #:schema",
       "scope": ["meta.preprocessor.toml"],
       "settings": {
-        "foreground": "#c898e8",
+        "foreground": "#C898E8",
         "fontStyle": "italic"
       }
     },
-    
+
     // ===== ERROR & INVALID =====
     {
       "name": "Invalid",
       "scope": ["invalid"],
       "settings": {
-        "foreground": "#f07075",
+        "foreground": "#F07075",
         "fontStyle": "bold underline"
       }
     },
@@ -1282,32 +1420,31 @@
       "name": "Invalid Deprecated",
       "scope": ["invalid.deprecated"],
       "settings": {
-        "foreground": "#c870a0",
-        // "fontStyle": "strikethrough"
+        "foreground": "#CE80AA"
       }
     },
-    
+
     // ===== LANGUAGE SPECIFIC - MARKDOWN =====
     {
       "name": "Markdown Fenced Code Language",
       "scope": ["text.html.markdown fenced_code.block.language"],
       "settings": {
-        "foreground": "#9870c8"
+        "foreground": "#AB8BD2"
       }
     },
     {
       "name": "Markdown Bold",
-      "scope": ["text.html.markdown markup.bold"],
+      "scope": ["text.html.markdown markup.bold", "markup.bold"],
       "settings": {
-        "foreground": "#e87850",
+        "foreground": "#E87850",
         "fontStyle": "bold"
       }
     },
     {
       "name": "Markdown Italic",
-      "scope": ["text.html.markdown markup.italic"],
+      "scope": ["text.html.markdown markup.italic", "markup.italic"],
       "settings": {
-        "foreground": "#c898e8",
+        "foreground": "#C898E8",
         "fontStyle": "italic"
       }
     },
@@ -1315,68 +1452,85 @@
       "name": "Markdown Strikethrough",
       "scope": ["text.html.markdown markup.strikethrough"],
       "settings": {
-        "foreground": "#f07075",
+        "foreground": "#F07075",
         "fontStyle": "strikethrough"
       }
     },
     {
       "name": "Markdown Inline Raw String",
-      "scope": ["text.html.markdown markup.inline.raw.string"],
+      "scope": [
+        "text.html.markdown markup.inline.raw.string",
+        "markup.inline.raw",
+        "markup.fenced_code.block"
+      ],
       "settings": {
-        "foreground": "#3de070"
+        "foreground": "#3DE070"
       }
     },
     {
       "name": "Markdown Underline Link",
-      "scope": ["text.html.markdown markup.underline.link"],
+      "scope": ["text.html.markdown markup.underline.link", "markup.underline.link"],
       "settings": {
-        "foreground": "#6aaedd"
+        "foreground": "#6AAEDD"
       }
     },
     {
       "name": "Markdown Meta Paragraph",
       "scope": ["text.html.markdown meta.paragraph"],
       "settings": {
-        "foreground": "#b0ccd0"
+        "foreground": "#B0CCD0"
+      }
+    },
+    {
+      "name": "Markdown — Quote",
+      "scope": [
+        "markup.quote"
+      ],
+      "settings": {
+        "foreground": "#7E9DA6",
+        "fontStyle": "italic"
       }
     },
     {
       "name": "Markdown Punctuation Definition Heading",
-      "scope": ["text.html.markdown punctuation.definition.heading"],
+      "scope": [
+        "text.html.markdown punctuation.definition.heading",
+        "punctuation.definition.heading.markdown"
+      ],
       "settings": {
-        "foreground": "#d4a83a",
+        "foreground": "#D4A83A",
         "fontStyle": "bold"
       }
     },
     {
       "name": "Markdown Heading",
-      "scope": ["text.html.markdown entity.name.section"],
+      "scope": ["text.html.markdown entity.name.section", "markup.heading"],
       "settings": {
-        "foreground": "#e8d040",
+        "foreground": "#E8D040",
         "fontStyle": "bold"
       }
     },
     {
       "name": "Markdown String Other Link Title",
-      "scope": ["text.html.markdown string.other.link.title"],
+      "scope": ["text.html.markdown string.other.link.title", "string.other.link.title.markdown"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#2DB8B0"
       }
     },
     {
       "name": "Markdown Meta Separator",
       "scope": ["text.html.markdown meta.separator"],
       "settings": {
-        "foreground": "#4a7080"
+        "foreground": "#819CA6"
       }
     },
-    
+
     // ===== REACT/JSX SPECIFIC =====
     {
       "name": "JSX Component",
       "scope": ["support.class.component.jsx", "support.class.component.tsx"],
       "settings": {
-        "foreground": "#e89858",
+        "foreground": "#E89858",
         "fontStyle": "bold"
       }
     },
@@ -1384,23 +1538,23 @@
       "name": "JSX Attribute",
       "scope": ["entity.other.attribute-name.jsx", "entity.other.attribute-name.tsx"],
       "settings": {
-        "foreground": "#f08898"
+        "foreground": "#F08898"
       }
     },
     {
       "name": "JSX Tag Bracket",
       "scope": ["punctuation.definition.tag.jsx", "punctuation.definition.tag.tsx"],
       "settings": {
-        "foreground": "#7a9098"
+        "foreground": "#879BA2"
       }
     },
-    
+
     // ===== TYPESCRIPT SPECIFIC =====
     {
       "name": "TypeScript Type",
       "scope": ["entity.name.type.ts", "entity.name.type.tsx"],
       "settings": {
-        "foreground": "#e89858",
+        "foreground": "#90B0EF",
         "fontStyle": "bold"
       }
     },
@@ -1408,7 +1562,7 @@
       "name": "TypeScript Interface",
       "scope": ["entity.name.type.interface.ts", "entity.name.type.interface.tsx"],
       "settings": {
-        "foreground": "#3dd8ce",
+        "foreground": "#3DD8CE",
         "fontStyle": "bold"
       }
     },
@@ -1416,35 +1570,35 @@
       "name": "TypeScript Type Alias",
       "scope": ["entity.name.type.alias.ts", "entity.name.type.alias.tsx"],
       "settings": {
-        "foreground": "#6aaedd",
+        "foreground": "#6AAEDD",
         "fontStyle": "bold"
       }
     },
-    
+
     // ===== DECORATORS & ANNOTATIONS =====
     {
       "name": "Decorator Symbol",
       "scope": ["punctuation.decorator"],
       "settings": {
-        "foreground": "#2db8b0",
+        "foreground": "#2DB8B0",
         "fontStyle": "bold"
       }
     },
     {
       "name": "Decorator Name",
-      "scope": ["entity.name.function.decorator"],
+      "scope": ["entity.name.function.decorator", "meta.decorator"],
       "settings": {
-        "foreground": "#2db8b0",
+        "foreground": "#2DB8B0",
         "fontStyle": "bold"
       }
     },
-    
+
     // ===== PYTHON SPECIFIC =====
     {
       "name": "Python Magic Method",
       "scope": ["support.function.magic.python"],
       "settings": {
-        "foreground": "#c898e8",
+        "foreground": "#C898E8",
         "fontStyle": "bold italic"
       }
     },
@@ -1452,30 +1606,48 @@
       "name": "Python Built-in Function",
       "scope": ["support.function.builtin.python"],
       "settings": {
-        "foreground": "#2db8b0"
+        "foreground": "#09CAC7"
       }
     },
-    
+
+    // ===== GO SPECIFIC =====
+    {
+      "name": "Go Declaration Keywords",
+      "scope": [
+        "keyword.package.go",
+        "keyword.var.go",
+        "keyword.const.go",
+        "keyword.function.go",
+        "keyword.type.go",
+        "keyword.struct.go",
+        "keyword.interface.go"
+      ],
+      "settings": {
+        "foreground": "#E87850",
+        "fontStyle": "bold"
+      }
+    },
+
     // ===== ADDITIONAL MODERN =====
     {
       "name": "Lambda Arrow",
       "scope": ["storage.type.function.lambda"],
       "settings": {
-        "foreground": "#c898e8"
+        "foreground": "#C898E8"
       }
     },
     {
       "name": "Generic Type Parameter",
       "scope": ["entity.name.type.parameter"],
       "settings": {
-        "foreground": "#c898e8"
+        "foreground": "#C898E8"
       }
     },
     {
       "name": "Module Export Default",
       "scope": ["keyword.control.default"],
       "settings": {
-        "foreground": "#2db8b0",
+        "foreground": "#2DB8B0",
         "fontStyle": "bold"
       }
     }
